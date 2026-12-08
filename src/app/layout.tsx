@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import "./globals.css";
+export const metadata: Metadata = { title: "Lumvik® — Digital experiences, made distinct.", description: "An independent digital studio building distinctive websites and digital experiences for ambitious businesses.", metadataBase: new URL("https://lumvikportfolio.vercel.app"), openGraph: { title: "Lumvik® — Digital experiences, made distinct.", description: "Strategy, design and development for ambitious businesses.", type: "website" } };
+export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="en"><body>{children}</body></html>; }
